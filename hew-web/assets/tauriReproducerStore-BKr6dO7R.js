@@ -1,0 +1,1 @@
+import{t as e}from"./preload-helper-7y9sWmk5.js";var t=class{async write(t,n){let{invoke:r}=await e(async()=>{let{invoke:e}=await import(`./core-BrXq0wPV.js`);return{invoke:e}},[]);return await r(`reproducer_write`,{name:t,contents:n})}};export{t as TauriReproducerStore};

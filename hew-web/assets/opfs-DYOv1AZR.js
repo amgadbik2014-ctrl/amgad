@@ -1,0 +1,1 @@
+async function e(e,t,n){try{return await e.getDirectoryHandle(t,{create:n})}catch{return null}}async function t(e,t){let n=await(await e.getFileHandle(t)).getFile();return new Uint8Array(await n.arrayBuffer())}async function n(e,t,n){let r=await(await e.getFileHandle(t,{create:!0})).createWritable();await r.write(new Uint8Array(n).buffer),await r.close()}export{e as n,n as r,t};

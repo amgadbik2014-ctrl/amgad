@@ -1,0 +1,1 @@
+import{G as e,U as t}from"./index-b2uX7M6m.js";var n=[`plugin_package_from_zip`,`plugin_consent`,`plugin_manifest_parse`,`plugin_hew_version_ok`,`plugin_install_check`,`plugin_grant_lines`];async function r(){await t();let r=e;for(let e of n)if(typeof r[e]!=`function`)throw Error(`This build of Hew cannot read plugin packages.`);return r}export{r as pluginWasm};

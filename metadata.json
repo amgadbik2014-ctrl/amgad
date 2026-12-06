@@ -1,0 +1,8 @@
+{
+  "name": "HewLaser 3D",
+  "description": "أداة رسم ثلاثي الأبعاد متعددة الطبقات مع تحديد السماكة من 1 إلى 20 مم، التعشيق التفاعلي لجميع الزوايا، وفرد التصميم للتصدير إلى ماكينات القص بالليزر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
